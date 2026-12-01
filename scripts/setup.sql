@@ -49,8 +49,7 @@ USE SCHEMA INTEGRATIONS;
 
 -- External Frostbyte objects
 CREATE OR REPLACE STAGE FROSTBYTE_RAW_STAGE
-    URL = 's3://sfquickstarts/data-engineering-with-snowpark-python/'
-;
+    URL = 's3://sfquickstarts/data-engineering-with-snowpark-python/';
 
 
 -- ----------------------------------------------------------------------------
