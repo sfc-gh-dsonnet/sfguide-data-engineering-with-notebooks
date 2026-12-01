@@ -49,8 +49,7 @@ USE SCHEMA INTEGRATIONS;
 
 -- External Frostbyte objects
 CREATE OR REPLACE STAGE FROSTBYTE_RAW_STAGE
-    URL = 's3://sfquickstarts/data-engineering-with-snowpark-python/'
-;
+    URL = 's3://sfquickstarts/data-engineering-with-snowpark-python/';
 
 
 -- ----------------------------------------------------------------------------
@@ -64,3 +63,9 @@ GRANT INSERT ON EVENT TABLE DEMO_DB.INTEGRATIONS.DEMO_EVENTS TO ROLE DEMO_ROLE;
 
 ALTER ACCOUNT SET EVENT_TABLE = DEMO_DB.INTEGRATIONS.DEMO_EVENTS;
 ALTER DATABASE DEMO_DB SET LOG_LEVEL = INFO;
+
+--------------------------------
+SHOW NOTEBOOK PROJECTS IN DEMO_DB.DEV_SCHEMA;
+
+--------------------------------
+--------------------------------
